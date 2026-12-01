@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.32",
+  "versionCode": 33,
+  "versionName": "0.33",
   "apkUrl": "https://github.com/drts-sv/airalert-releases/releases/latest/download/airalert.apk",
-  "sha256": "a1c583ec9eb50974051dd0b4e1ce0daa60d2db603b93f963ed0806c37aac9353",
-  "notes": "Сборка 0.32 (versionCode 32) из GitHub Actions"
+  "sha256": "f8fe075fce941688c06e313d1f995de742c8c6877dd1d4c1da02e6d1e07262bb",
+  "notes": "Сборка 0.33 (versionCode 33) из GitHub Actions"
 }

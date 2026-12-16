@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "0.44",
+  "versionCode": 45,
+  "versionName": "0.45",
   "apkUrl": "https://github.com/drts-sv/airalert-releases/releases/latest/download/airalert.apk",
-  "sha256": "ee0450e2c54f5a24327b2931d2b244a342d37394a9aa53c58fa0649b56b6a706",
-  "notes": "Сборка 0.44 (versionCode 44) из GitHub Actions"
+  "sha256": "af47d2b382048442a715dfb92b2bbdf38e702f2f76704f6a587a1b50630c21d6",
+  "notes": "Сборка 0.45 (versionCode 45) из GitHub Actions"
 }
